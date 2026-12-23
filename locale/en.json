@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MCP-UI inline preview",
+    "description": "Renders MCP-UI resources returned by MCP tools inline in DSH tool cards: external URL pages, raw HTML and basic Remote DOM widgets, inside sandboxed iframes. Configure the wire tool names in the plugin config; the default list covers the mcp-ui-example demo tools."
+  }
+}
