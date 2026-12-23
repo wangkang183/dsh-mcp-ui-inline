@@ -1,0 +1,16 @@
+# MCP-UI inline renderer. Renders MCP-UI resources returned by the listed wire tools.
+# `auto: true` would instead decorate every mcp__* tool; keep the explicit list
+# here so text-only MCP tools keep DSH's built-in generic tool card.
+- insert:
+    - id: mcp-ui-inline
+      name: '@local/mcp-ui-inline'
+      config:
+        # Only these external origins are allowed to load inside the inline iframe.
+        # All other external URLs remain available through the "open in new tab" link.
+        externalOrigins:
+          - https://remote-mcp-server-authless.idosalomon.workers.dev
+        tools:
+          - mcp__mcp-ui-example__show_task_status
+          - mcp__mcp-ui-example__show_user_status
+          - mcp__mcp-ui-example__show_remote_dom_react
+          - mcp__mcp-ui-example__show_remote_dom_web_components
