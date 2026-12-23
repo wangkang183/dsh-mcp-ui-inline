@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MCP-UI 内嵌预览",
+    "description": "把 MCP 工具返回的 MCP-UI 资源直接内嵌显示在 DSH 的工具卡片中：外链页面、HTML 和基础 Remote DOM 组件均在沙箱 iframe 内渲染。可在插件配置里填写要接管的工具名，默认列表覆盖 mcp-ui-example 演示服务的四个 UI 工具。"
+  }
+}
