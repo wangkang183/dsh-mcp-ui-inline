@@ -1,0 +1,54 @@
+{
+  "name": "@local/mcp-ui-inline",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Inline MCP-UI rendering and a confirmed action bridge for MCP tool results in DeepSeek Harness.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangkang183/dsh-mcp-ui-inline.git"
+  },
+  "homepage": "https://github.com/wangkang183/dsh-mcp-ui-inline",
+  "bugs": {
+    "url": "https://github.com/wangkang183/dsh-mcp-ui-inline/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "mcp-ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-tool",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
